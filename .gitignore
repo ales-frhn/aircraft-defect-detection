@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Data (trop lourd pour Git)
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+
+# Models (utiliser Git LFS ou HuggingFace Hub)
+models/*.pt
+models/*.pth
+models/*.onnx
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & runs
+runs/
+wandb/
+mlruns/
+*.log
+
+# Env vars
+.env
+*.env
+
+# Roboflow key
+roboflow_key.txt
