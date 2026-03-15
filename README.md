@@ -193,7 +193,7 @@ Features:
 - 📋 Auto-generated inspection report
 - ⬇️ Download annotated result
 
-> 💡 **Tip:** Lower the confidence threshold to ~0.20 for best results with this model.
+> 💡 **Tip:** Lower the confidence threshold to ~0.15 for best results with this model.
 
 ![Demo Screenshot](assets/demo_screenshot.png)
 
