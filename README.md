@@ -268,5 +268,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-<sub>Built in one night · Computer Vision · Aéronautique · YOLOv8n · CPU Training</sub>
+<sub>Computer Vision · Aéronautique · YOLOv8n · CPU Training</sub>
 </div>
